@@ -20,6 +20,7 @@
 <table>
 <tr><th width="30%">Nombre</th><th width="70%">Descripción</th></tr>
 <tr><td colspan="2"><b>Trainers para juegos de PC gratis</b></td></tr>
+<tr><td><img src="docs/icons/last-hero-of-nostalgaia-trainer.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/last-hero-of-nostalgaia-trainer/blob/main/README.es.md">The Last Hero of Nostalgaia</a></b></td><td>11 trucos con atajos de teclado. Solo offline. Para la versión de Xbox / Microsoft Store en PC (64 bits).</td></tr>
 <tr><td><img src="docs/icons/vampire-survivors-trainer.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/vampire-survivors-trainer/blob/main/README.es.md">Vampire Survivors</a></b></td><td>11 trucos con atajos de teclado. Solo offline. Para la versión de Steam (64 bits).</td></tr>
 <tr><td><img src="docs/icons/warhammer-survivors-trainer.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/warhammer-survivors-trainer/blob/main/README.es.md">Warhammer Survivors</a></b></td><td>11 trucos con atajos de teclado. Para la versión de GOG (64 bits).</td></tr>
 </table>
