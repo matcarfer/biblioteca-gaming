@@ -24,6 +24,14 @@
 <tr><td><img src="docs/icons/warhammer-survivors-trainer.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/warhammer-survivors-trainer">Warhammer Survivors</a></b></td><td>11 trucos con atajos de teclado. Para la versión de GOG (64 bits).</td></tr>
 </table>
 
+## 🔧 Arreglos
+
+<table>
+<tr><th width="30%">Nombre</th><th width="70%">Descripción</th></tr>
+<tr><td colspan="2"><b>Arreglos para juegos de PC gratis</b></td></tr>
+<tr><td><img src="docs/icons/sega-rally-revo-pc-stutter-fix.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/sega-rally-revo-pc-stutter-fix">SEGA Rally Revo</a></b></td><td>Elimina los microtirones constantes en PC. Código abierto.</td></tr>
+</table>
+
 ---
 
 <sub>

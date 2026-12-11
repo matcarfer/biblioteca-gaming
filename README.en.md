@@ -24,6 +24,14 @@
 <tr><td><img src="docs/icons/warhammer-survivors-trainer.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/warhammer-survivors-trainer">Warhammer Survivors</a></b></td><td>11 cheats with keyboard shortcuts. For the GOG version (64-bit).</td></tr>
 </table>
 
+## 🔧 Fixes
+
+<table>
+<tr><th width="30%">Name</th><th width="70%">Description</th></tr>
+<tr><td colspan="2"><b>Free PC game fixes</b></td></tr>
+<tr><td><img src="docs/icons/sega-rally-revo-pc-stutter-fix.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/sega-rally-revo-pc-stutter-fix">SEGA Rally Revo</a></b></td><td>Removes the constant micro-stutter on PC. Open source.</td></tr>
+</table>
+
 ---
 
 <sub>
